@@ -1,0 +1,28 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+
+# IDE & Misc
+.vscode/
+.idea/
+.DS_Store
+.gemini/
+.agent/
+.agents/
+knowledge/
+brain/
+walkthrough.md
+implementation_plan.md
+task.md
+test_*.py
+*.log
